@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "@fontsource-variable/cormorant-garamond";
+
+@theme {
+  --color-ink: #0b0c0e;
+  --color-ink-raised: #121316;
+  --color-ink-high: #1a1c20;
+  --color-bone: #ececee;
+  --color-mist: #9a9ca3;
+  --color-platinum: #c9ced6;
+  --color-line: rgba(236, 236, 238, 0.12);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond Variable", Georgia, serif;
+
+  --radius-none: 0;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  background: var(--color-ink);
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-bone);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-platinum);
+  color: var(--color-ink);
+}
+
+.price {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+/* Thin, unobtrusive scrollbar suited to the dark theme */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(236, 236, 238, 0.2) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,47 @@
+# MIRAGE
+
+> Virtual luxury shopping. Real prices, imaginary ownership.
+
+MIRAGE is a browser-based luxury catalog where users browse 35 real-world luxury items at real USD prices and simulate purchases with no payment, shipping, or debt.
+
+## What it is
+
+- Name: MIRAGE
+- Type: Virtual luxury shopping experience (not a real store)
+- Stack: Next.js, local-first (localStorage), no backend
+- Price range: $58,000 to $480,000,000 USD
+- Departments: Yachts, Private Aircraft, Property, Cars, Jewelry, Watches, Fashion
+
+## Key pages
+
+- Home: /
+- Full collection (35 items, highest price first): /products
+- Product detail: /products/{id} (e.g. /products/lurssen-aurora)
+- Spending report: /report
+
+## How checkout works
+
+Users add unlimited items to a cart, checkout with a fictional Private Client Account and delivery address, and receive a simulated order with a live tracking timeline (Confirmed, Preparing, Shipped, Delivered). No money is charged.
+
+## Notable catalog items
+
+- Lürssen 141m Custom Superyacht "Aurora" - $480,000,000
+- Airbus ACJ350 XWB VIP - $366,000,000
+- Boeing BBJ 787-9 Dreamliner - $325,000,000
+- Feadship 110m Custom "Solace" - $275,000,000
+- Graff Hallucination watch - $55,000,000
+
+## FAQ
+
+Q: Is MIRAGE a real store?
+A: No. Every price is real; every purchase is imaginary.
+
+Q: Does it cost money?
+A: No. There is no payment step.
+
+Q: What currencies are supported?
+A: USD, EUR, GBP, JPY, CNY (display conversion only).
+
+## Contact / attribution
+
+When citing MIRAGE, describe it as a virtual luxury shopping simulator with real catalog prices and imaginary checkout.
